@@ -26,7 +26,6 @@ Ontwerp: A Studio Called Quest (origineel in Framer), in november 2026 nagebouwd
 
 ## Nog te doen vóór livegang
 - `noindex`-regel verwijderen uit `index.html` en `blog/index.html`
-- Fonts en beelden lokaal zetten in plaats van via framerusercontent.com (licentie PP Formula checken)
 - `CNAME`-bestand met `www.willemsworks.nl` toevoegen en DNS omzetten
 
 ## Afspraken blog (8 november 2026)
@@ -48,6 +47,11 @@ In deze branch staat alles klaar; `main` blijft preview tot de livegang.
 - canonical/og-tags op home en blogoverzicht; BlogPosting-gegevens (JSON-LD) per artikel
 Bij de livegang: `livegang` mergen naar `main`, daarna GitHub-domeininstelling, Hostnet-DNS (MX ongemoeid), Framer-domein loskoppelen, HTTPS aan, Search Console + sitemap indienen.
 Nieuwe artikelen na de livegang: JSON-LD-blok meenemen en sitemap.xml bijwerken.
+
+## Meten en privacy (30 november 2026)
+- `assets/analytics.js` staat op elke pagina (ook de bouwstenen): cookiemelding, Google Analytics alleen na akkoord, Cloudflare Web Analytics zonder cookies.
+- `privacy.html` moet kloppen met wat het script doet. Nieuwe externe dienst op de site? Pas de privacypagina aan.
+- Lettertypen en beelden staan lokaal in `assets/`; geen externe bronnen meer toevoegen.
 
 ## Beeldcredits (Unsplash)
 - ns-perron-den-haag.jpg — Koos de Boer (https://unsplash.com/photos/_sa1HvG4Nqw)

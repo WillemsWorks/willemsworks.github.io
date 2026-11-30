@@ -3,19 +3,19 @@
    Fonts en beelden worden voorlopig nog van de Framer-CDN geladen (zie README). */
 
 @font-face { font-family: "PP Formula Extended"; font-weight: 700; font-display: swap;
-  src: url("https://framerusercontent.com/assets/uFYJ6xGabtuR4WQfkAKmcChREs.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-extended-700.woff2") format("woff2"); }
 @font-face { font-family: "PP Formula Semi Extended"; font-weight: 700; font-display: swap;
-  src: url("https://framerusercontent.com/assets/FD70etBNjyfxhua4t0sCTMab4.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-semi-extended-700.woff2") format("woff2"); }
 @font-face { font-family: "PP Formula Narrow"; font-weight: 600; font-display: swap;
-  src: url("https://framerusercontent.com/assets/fT6dAoOJ00vHoPBquK2Yb5POOc.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-narrow-600.woff2") format("woff2"); }
 @font-face { font-family: "PP Formula"; font-weight: 400; font-display: swap;
-  src: url("https://framerusercontent.com/assets/YrR4iWxwnzxas6ITI8VD0iUfc.woff2") format("woff2"); }
+  src: url("/assets/fonts/pp-formula-400.woff2") format("woff2"); }
 @font-face { font-family: "BDO Grotesk"; font-weight: 400; font-display: swap;
-  src: url("https://framerusercontent.com/assets/ikUELtnonKBBjOPq4DSnfaWqBM.woff2") format("woff2"); }
+  src: url("/assets/fonts/bdo-grotesk-400.woff2") format("woff2"); }
 @font-face { font-family: "BDO Grotesk"; font-weight: 500; font-display: swap;
-  src: url("https://framerusercontent.com/assets/iUOVWtLYI8neEiEG4yVlDTlfo.woff2") format("woff2"); }
+  src: url("/assets/fonts/bdo-grotesk-500.woff2") format("woff2"); }
 @font-face { font-family: "BDO Grotesk"; font-weight: 600; font-display: swap;
-  src: url("https://framerusercontent.com/assets/DqD45dbZMdbPCfwSidVYGkEoWhw.woff2") format("woff2"); }
+  src: url("/assets/fonts/bdo-grotesk-600.woff2") format("woff2"); }
 
 :root {
   --dark: #3a2e59;
@@ -85,7 +85,7 @@ a { color: inherit; }
 .sub { color: var(--grey); font-size: 16px; max-width: 320px; }
 
 /* ---------- Hero ---------- */
-.hero { margin-top: 16px; scroll-margin-top: 0; border-radius: 20px; min-height: 868px; background: url("https://framerusercontent.com/images/M7l2TOU5VIVAHOJz5cVJagVQXM.png") center/cover no-repeat, linear-gradient(135deg, #d6d8ff, #e8ffd0); position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 160px 64px 120px; overflow: hidden; }
+.hero { margin-top: 16px; scroll-margin-top: 0; border-radius: 20px; min-height: 868px; background: url("/assets/img/M7l2TOU5VIVAHOJz5cVJagVQXM.png") center/cover no-repeat, linear-gradient(135deg, #d6d8ff, #e8ffd0); position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 160px 64px 120px; overflow: hidden; }
 .hero h1 { font-family: var(--display); font-weight: 700; font-size: clamp(34px, 3.4vw, 48px); line-height: 1.15; letter-spacing: -.01em; max-width: 560px; }
 .hero p { font-family: "PP Formula", var(--body); font-size: clamp(18px, 1.7vw, 24px); line-height: 1.35; margin-top: 32px; max-width: 560px; }
 .hero-art { justify-self: center; width: min(580px, 100%); mix-blend-mode: multiply; }
