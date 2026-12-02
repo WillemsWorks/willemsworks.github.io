@@ -55,7 +55,7 @@ Nieuwe artikelen na de livegang: JSON-LD-blok meenemen en sitemap.xml bijwerken.
 
 ## Algemene voorwaarden (2 december 2026)
 - `voorwaarden.html` en `privacy.html`: tweetalig NL/EN met taalschakelaar (`assets/lang.js`, keuze in localStorage `ww-lang`; de cookiemelding in `assets/analytics.js` volgt die taal). Stijl: blok "Juridische pagina's" in `assets/styles.css` (hero met verloop, kaarten per artikel).
-- Voorwaarden: WillemsWorks Beheer B.V. v1.3. Link "Voorwaarden" staat in de footer van elke pagina; nieuwe pagina's uit `blog/_sjabloon.html` krijgen die vanzelf.
+- Voorwaarden: WillemsWorks Beheer B.V. v1.3; privacy v1.1. Versie en datum staan bovenaan in de hero van beide pagina's. Link "Voorwaarden" staat in de footer van elke pagina; nieuwe pagina's uit `blog/_sjabloon.html` krijgen die vanzelf.
 - Wijzigt de tekst? Versienummer en datum bovenaan en onderaan de pagina bijwerken; oude versies bewaren in de projectkennis.
 
 ## Beeldcredits (Unsplash)
