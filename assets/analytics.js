@@ -5,6 +5,11 @@
   var KEY = 'ww-cookiekeuze', JAAR = 365 * 864e5;
   if (!/(^|\.)willemsworks\.nl$/.test(location.hostname)) return;
 
+  var TXT = {
+    nl: { kop: 'Mag ik meten wat je leest?', tekst: 'Google Analytics plaatst dan cookies.', meer: 'Meer weten', nee: 'Weigeren', ja: 'Accepteren', inst: 'Cookie-instellingen' },
+    en: { kop: 'May I measure what you read?', tekst: 'Google Analytics then places cookies.', meer: 'Learn more', nee: 'Decline', ja: 'Accept', inst: 'Cookie settings' }
+  };
+  function taal() { try { return localStorage.getItem('ww-lang') === 'en' ? 'en' : 'nl'; } catch (e) { return 'nl'; } }
   function lees() {
     try { var v = JSON.parse(localStorage.getItem(KEY)); return v && Date.now() - v.t < JAAR ? v.k : null; }
     catch (e) { return null; }
@@ -38,10 +43,10 @@
   }
   function melding() {
     if (document.getElementById('ww-cookie')) return;
-    var b = document.createElement('div');
+    var b = document.createElement('div'), t = TXT[taal()];
     b.id = 'ww-cookie'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-labelledby', 'ww-cookie-kop');
-    b.innerHTML = '<p><strong id="ww-cookie-kop">Mag ik meten wat je leest?</strong><br>Google Analytics plaatst dan cookies. <a href="/privacy.html">Meer weten</a></p>' +
-      '<div><button type="button" data-k="nee">Weigeren</button><button type="button" data-k="ja">Accepteren</button></div>';
+    b.innerHTML = '<p><strong id="ww-cookie-kop">' + t.kop + '</strong><br>' + t.tekst + ' <a href="/privacy.html">' + t.meer + '</a></p>' +
+      '<div><button type="button" data-k="nee">' + t.nee + '</button><button type="button" data-k="ja">' + t.ja + '</button></div>';
     b.addEventListener('click', function (e) {
       var k = e.target.getAttribute('data-k'); if (!k) return;
       bewaar(k); if (k === 'ja') startGA(); else stopGA(); b.remove();
@@ -51,7 +56,7 @@
   function links() {
     var doel = document.querySelector('.footer .social') || document.querySelector('.doc-footer') || document.querySelector('footer') || document.body;
     var w = document.createElement('span'); w.className = 'ww-privacy';
-    w.innerHTML = '<a href="/privacy.html">Privacy</a><button type="button">Cookie-instellingen</button>';
+    w.innerHTML = '<a href="/privacy.html">Privacy</a><button type="button">' + TXT[taal()].inst + '</button>';
     w.querySelector('button').addEventListener('click', melding);
     doel.appendChild(w);
   }
