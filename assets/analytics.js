@@ -62,7 +62,7 @@
   }
   function stijl() {
     var s = document.createElement('style');
-    s.textContent = '#ww-cookie{position:fixed;z-index:1000;left:16px;bottom:16px;max-width:380px;width:calc(100% - 32px);box-sizing:border-box;background:#fff;color:#3a2e59;border:1px solid #d9d6ea;border-radius:16px;padding:18px 20px;box-shadow:0 12px 40px rgba(58,46,89,.18);font:15px/1.45 "BDO Grotesk",sans-serif;text-align:left}' +
+    s.textContent = '#ww-cookie{position:fixed;z-index:1000;left:50%;transform:translateX(-50%);bottom:16px;max-width:520px;width:calc(100% - 32px);box-sizing:border-box;background:#fff;color:#3a2e59;border:1px solid #d9d6ea;border-radius:16px;padding:18px 20px;box-shadow:0 12px 40px rgba(58,46,89,.18);font:15px/1.45 "BDO Grotesk",sans-serif;text-align:center}' +
       '#ww-cookie p{margin:0 0 14px;color:inherit;font-size:15px}#ww-cookie a{color:inherit;text-decoration:underline}#ww-cookie div{display:flex;gap:10px}' +
       '#ww-cookie button{flex:1;font:inherit;cursor:pointer;padding:9px 12px;border-radius:99px;border:1px solid #3a2e59;background:#fff;color:#3a2e59}#ww-cookie button:hover,#ww-cookie button:focus-visible{background:#c4ff48}' +
       '.ww-privacy{display:inline-flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:center}.doc-footer .ww-privacy{display:flex;margin-top:12px}' +
