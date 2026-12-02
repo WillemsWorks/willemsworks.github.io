@@ -53,6 +53,10 @@ Nieuwe artikelen na de livegang: JSON-LD-blok meenemen en sitemap.xml bijwerken.
 - `privacy.html` moet kloppen met wat het script doet. Nieuwe externe dienst op de site? Pas de privacypagina aan.
 - Lettertypen en beelden staan lokaal in `assets/`; geen externe bronnen meer toevoegen.
 
+## Algemene voorwaarden (2 december 2026)
+- `voorwaarden.html`: algemene voorwaarden WillemsWorks Beheer B.V. v1.3, NL/EN met taalschakelaar (alleen CSS/JS op de pagina zelf). Link "Voorwaarden" staat in de footer van elke pagina; nieuwe pagina's uit `blog/_sjabloon.html` krijgen die vanzelf.
+- Wijzigt de tekst? Versienummer en datum bovenaan en onderaan de pagina bijwerken; oude versies bewaren in de projectkennis.
+
 ## Beeldcredits (Unsplash)
 - ns-perron-den-haag.jpg — Koos de Boer (https://unsplash.com/photos/_sa1HvG4Nqw)
 - sanquin-donatie-arm.jpg — Nils Huenerfuerst (https://unsplash.com/photos/S6xwgXRpg3U)
