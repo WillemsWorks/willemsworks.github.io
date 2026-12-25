@@ -71,3 +71,6 @@ Nieuwe artikelen na de livegang: JSON-LD-blok meenemen en sitemap.xml bijwerken.
 - hoomie-plieger-plant.jpg — illustratie van Floris Deerenberg met de logo's van Plieger Groep en Hoomie. Geplaatst op verzoek van Paul (24 dec 2026); toestemming van Plieger Groep niet gevraagd.
 - tesla-logo-regendruppels.jpg (+ -thumb) — Birk Enwald (https://unsplash.com/photos/hd28VWcitOU)
 - tesla-jan-voorwiel.jpg — eigen foto Paul Willems (in de tekst van "Het merk achter de CEO")
+- peugeot-305-break-brochure.jpg (+ -thumb) — brochure Peugeot, jaren tachtig, bijgesneden. Geplaatst met bronvermelding op verzoek van Paul (25 dec 2026); toestemming van Peugeot niet gevraagd.
+- peugeot-205t16-e-t16.jpg — beeld van de Peugeot-site, bijgesneden. Geplaatst met bronvermelding op verzoek van Paul (25 dec 2026); toestemming niet gevraagd.
+- renault-espace-oud-nieuw.jpg — Newmobility.news, met AI gemaakt op basis van afbeeldingen van Renault. Geplaatst met bronvermelding en link op verzoek van Paul (25 dec 2026); toestemming niet gevraagd.
