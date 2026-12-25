@@ -74,4 +74,4 @@ Nieuwe artikelen na de livegang: JSON-LD-blok meenemen en sitemap.xml bijwerken.
 - peugeot-305-break-brochure.jpg (+ -thumb) — brochure Peugeot, jaren tachtig, bijgesneden. Geplaatst met bronvermelding op verzoek van Paul (25 dec 2026); toestemming van Peugeot niet gevraagd.
 - peugeot-205t16-e-t16.jpg — beeld van de Peugeot-site, bijgesneden. Geplaatst met bronvermelding op verzoek van Paul (25 dec 2026); toestemming niet gevraagd.
 - renault-espace-oud-nieuw.jpg — Newmobility.news, met AI gemaakt op basis van afbeeldingen van Renault. Geplaatst met bronvermelding en link op verzoek van Paul (25 dec 2026); toestemming niet gevraagd.
-- peugeot-304-305-inruil.jpg — eigen foto, familiearchief Paul Willems (hero van "Onze Peugeot 305 komt nooit meer terug")
+- peugeot-304-305-inruil.jpg — eigen foto, familiearchief Paul Willems (hero van "De beste achterbank om te dromen van een plek achter het stuur")
